@@ -27,3 +27,6 @@ src/open_refinery/static/*
 .env
 # personal Claude Code permissions (not shared)
 .claude/settings.local.json
+# Hugo build output
+/public/
+.hugo_build.lock
