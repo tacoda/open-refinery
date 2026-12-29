@@ -1,3 +1,9 @@
+---
+title: "Adopting open-refinery"
+weight: 10
+no_favicon: true
+---
+
 # Adopting open-refinery
 
 The path from an empty machine to a pull request the factory opened, with the

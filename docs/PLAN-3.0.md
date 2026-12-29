@@ -1,3 +1,9 @@
+---
+title: "Plan 3.0"
+weight: 60
+no_favicon: true
+---
+
 # open-refinery 3.0 — the road to a working factory
 
 *A ticket goes in, a pull request comes out, nothing merges itself.*

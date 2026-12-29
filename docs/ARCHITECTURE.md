@@ -1,3 +1,9 @@
+---
+title: "Architecture"
+weight: 20
+no_favicon: true
+---
+
 # Architecture
 
 open-refinery is a self-hosted server that runs a **software factory**. Work

@@ -1,3 +1,9 @@
+---
+title: "Limitations"
+weight: 50
+no_favicon: true
+---
+
 # Limitations
 
 What open-refinery does not do, stated plainly. Read it before adopting rather

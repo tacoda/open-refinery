@@ -1,3 +1,9 @@
+---
+title: "Features"
+weight: 30
+no_favicon: true
+---
+
 # open-refinery — the feature list
 
 *What exists, and who can reach it. Companion to

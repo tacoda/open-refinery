@@ -1,3 +1,9 @@
+---
+title: "Road to 3.0"
+weight: 70
+no_favicon: true
+---
+
 # The road to 3.0 — subtraction
 
 2.25.0 shipped a feature-complete platform. What it also shipped was **two of
