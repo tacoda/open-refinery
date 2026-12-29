@@ -1,3 +1,9 @@
+---
+title: "Glossary"
+weight: 40
+no_favicon: true
+---
+
 # Glossary
 
 Every term open-refinery uses, defined once. Read this before the code: the

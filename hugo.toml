@@ -6,9 +6,24 @@ disableHugoGeneratorInject = true
 [module]
   [[module.imports]]
     path = "github.com/tacoda/tacoda-hugo-theme"
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+  [[module.mounts]]
+    source = "docs"
+    target = "content/docs"
+  [[module.mounts]]
+    source = "."
+    target = "content/docs"
+    files = ["LIMITATIONS.md"]
 
 [params]
   style = "daylight"
+  home = "https://www.tacoda.dev/"
+  repo = "https://github.com/tacoda/open-refinery"
 
 [security]
-  allowContent = ['^text/html$']
+  allowContent = ['^text/html$', '^text/markdown$']
